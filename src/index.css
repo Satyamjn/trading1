@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+/* 🌙 Dark Theme Variables */
+@theme {
+  --color-background: hsl(210 20% 8%);
+  --color-foreground: hsl(210 10% 95%);
+
+  --color-card: hsl(210 18% 10%);
+  --color-card-foreground: hsl(210 10% 95%);
+
+  --color-border: hsl(210 15% 18%);
+  --color-secondary: hsl(210 15% 15%);
+
+  --color-primary: hsl(160 84% 39%);
+  --color-primary-foreground: hsl(210 20% 98%);
+
+  --color-muted-foreground: hsl(210 14% 70%);
+
+  --color-success: hsl(150 75% 45%);
+}
+
+/* Apply main background */
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+
+
+/* Add to your global CSS file */
+@media (max-width: 768px) {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Prevent text overflow */
+  .truncate-mobile {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+/* Responsive breakpoints */
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+
+
+
+/* 
+@layer base {
+  :root {
+    --background: 210 20% 8%;
+    --foreground: 210 10% 95%;
+
+    --card: 210 18% 10%;
+    --card-foreground: 210 10% 95%;
+
+    --popover: 210 18% 12%;
+    --popover-foreground: 210 10% 95%;
+
+    --primary: 174 72% 48%;
+    --primary-foreground: 210 20% 8%;
+
+    --secondary: 210 15% 15%;
+    --secondary-foreground: 210 10% 95%;
+
+    --muted: 210 15% 18%;
+    --muted-foreground: 210 10% 60%;
+
+    --accent: 174 72% 48%;
+    --accent-foreground: 210 20% 8%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 210 20% 8%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 210 10% 95%;
+
+    --border: 210 15% 20%;
+    --input: 210 15% 15%;
+    --ring: 174 72% 48%;
+
+    --chart-bg: 210 20% 6%;
+    --order-book-buy: 142 76% 45%;
+    --order-book-sell: 0 72% 55%;
+
+    --radius: 0.375rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 20% 8%;
+    --foreground: 210 10% 95%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+} */
